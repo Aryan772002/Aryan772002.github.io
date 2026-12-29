@@ -6,11 +6,12 @@ A one-page, responsive portfolio for Wellfound and software engineering applicat
 
 Open `index.html` in a browser.
 
-## Publish with GitHub Pages
+## Published site
 
-1. Create a public repository named `Aryan772002.github.io` on GitHub.
-2. Add `index.html` to the repository root and commit it.
-3. In **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
-4. The site will be available at `https://Aryan772002.github.io/` after GitHub Pages finishes its first deployment.
+Live: <https://aryan772002.github.io/>
+
+Source: <https://github.com/Aryan772002/Aryan772002.github.io>
+
+GitHub Pages deploys the repository root from the `main` branch. Update `index.html` and commit to `main` to publish changes.
 
 The project links point to the existing `grounded-or-not`, `AI-Contract-Analysis-Assistant`, and `mockmate` repositories and their live demos. The portfolio avoids adding a personal email address or experience details that were not provided.
