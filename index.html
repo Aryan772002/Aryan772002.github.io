@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <meta name="description" content="Aryan builds Python software and practical AI tools, with a focus on clear behavior, useful evidence, and thoughtful engineering.">
+  <title>Aryan — Python · AI/ML · Software Engineering</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101713;--panel:#17211c;--panel2:#1b2821;--ink:#f1f5ef;--muted:#a3b0a6;--line:#2a3930;--green:#b9f27c;--green2:#7fce5a;--blue:#a8c9ff;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}.brand{font-weight:760;letter-spacing:-.04em;text-decoration:none}.brand b{color:var(--green)}.nav{display:flex;gap:27px;align-items:center}.nav a{font-size:.88rem;color:var(--muted);text-decoration:none}.nav a:hover{color:var(--ink)}.nav .nav-cta{color:var(--green);border:1px solid #496340;border-radius:8px;padding:8px 13px}
+    .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center;padding:90px 0 82px}.eyebrow{display:flex;align-items:center;gap:9px;color:var(--green);font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;font-weight:760}.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 14px #b9f27c99}.hero h1{font-size:clamp(3rem,7.5vw,6rem);letter-spacing:-.075em;line-height:.98;margin:21px 0 22px;max-width:780px}.hero h1 span{color:var(--green)}.intro{max-width:595px;color:#b6c2b8;font-size:1.1rem;line-height:1.75;margin:0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.button{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:720;font-size:.9rem;border-radius:8px;padding:11px 16px;border:1px solid var(--line);transition:transform .18s ease,border-color .18s ease}.button:hover{transform:translateY(-2px);border-color:#647d68}.button.primary{color:#132012;background:var(--green);border-color:var(--green)}.button.primary:hover{background:#c8f99a}.button svg{width:16px;height:16px}.hero-card{position:relative;background:linear-gradient(145deg,#1b2821,#141d18);border:1px solid #304036;border-radius:14px;padding:20px;box-shadow:0 24px 80px #0003;overflow:hidden}.hero-card:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-100px;top:-120px;background:#b9f27c14;filter:blur(3px)}.card-head{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px;color:var(--muted);font-size:.76rem}.lights{display:flex;gap:6px}.lights i{width:7px;height:7px;border-radius:50%;background:#3b4b40}.lights i:first-child{background:#b9f27c}.code{position:relative;z-index:1;font: .82rem/1.9 ui-monospace,SFMono-Regular,Consolas,monospace;padding:16px 0 4px;color:#dce9dc}.code .dim{color:#829487}.code .key{color:var(--blue)}.code .value{color:var(--green)}.code .comment{color:#7d8d82}.hero-note{position:relative;z-index:1;margin-top:13px;padding-top:13px;border-top:1px solid var(--line);font-size:.77rem;color:#9eada1}
+    .meta{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.meta div{padding:19px 22px 19px 0}.meta div+div{border-left:1px solid var(--line);padding-left:24px}.meta strong{display:block;color:var(--green);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}.meta span{display:block;color:#c0cbc1;margin-top:4px;font-size:.91rem}
+    section{scroll-margin-top:24px}.section{padding:78px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:28px}.kicker{color:var(--green);font-size:.75rem;font-weight:760;letter-spacing:.14em;text-transform:uppercase}.section h2{font-size:clamp(2rem,4.5vw,3rem);letter-spacing:-.06em;line-height:1.1;margin:8px 0 0}.section-top p{max-width:405px;color:var(--muted);margin:0;font-size:.95rem}.projects{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.project{min-height:325px;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:25px;display:flex;flex-direction:column;position:relative;overflow:hidden}.project:hover{border-color:#50634f}.project.main{background:linear-gradient(145deg,#1c2922,#17211c)}.project-main-top{display:flex;justify-content:space-between;gap:14px;align-items:start}.project-id{font: .73rem ui-monospace,monospace;color:#87968b}.project h3{font-size:1.5rem;letter-spacing:-.04em;margin:12px 0 9px}.project p{color:#b1bdb3;margin:0;max-width:600px;font-size:.92rem}.project .detail{font-size:.82rem;color:#87988b;margin-top:13px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}.tag{font-size:.72rem;color:#d4dfd5;border:1px solid #34453a;border-radius:999px;padding:4px 9px}.project-bottom{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-top:auto;padding-top:26px}.project-link{color:var(--green);font-size:.86rem;font-weight:700;text-decoration:none}.project-link:hover{text-decoration:underline}.arrow{color:var(--green);font-size:1.15rem}.project-mark{display:grid;place-items:center;width:48px;height:48px;border:1px solid #3a4c3d;border-radius:12px;color:var(--green);font: .8rem ui-monospace,monospace;background:#17221a}.project-mark svg{width:23px;height:23px}.project.secondary{background:linear-gradient(145deg,#19251f,#151d19)}.project.secondary p{max-width:400px}.project.secondary .detail{max-width:410px}.project.secondary:last-child{grid-column:1/-1;min-height:260px}
+    .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.principle{padding:20px;border-top:1px solid #52634f;background:linear-gradient(180deg,#151e19,transparent)}.principle .num{color:var(--green);font: .77rem ui-monospace,monospace}.principle h3{font-size:1.06rem;letter-spacing:-.02em;margin:15px 0 6px}.principle p{color:var(--muted);font-size:.88rem;margin:0}.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:13px 15px}.skill strong{display:block;font-size:.87rem}.skill span{display:block;color:var(--muted);font-size:.75rem;margin-top:3px}.contact{background:linear-gradient(110deg,#1c2b21,#17211c);border:1px solid #34453a;border-radius:13px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:22px}.contact h2{font-size:clamp(1.7rem,4vw,2.7rem);margin:7px 0 8px}.contact p{color:var(--muted);margin:0;max-width:540px}.foot{display:flex;justify-content:space-between;align-items:center;color:#829087;padding:25px 0 35px;border-top:1px solid var(--line);font-size:.78rem}.foot a{color:#c5d1c7;text-decoration:none}.foot a:hover{color:var(--green)}.foot-links{display:flex;gap:17px}
+    @media(max-width:780px){.hero{grid-template-columns:1fr;gap:35px;padding:65px 0 55px}.hero-card{max-width:590px}.projects{grid-template-columns:1fr}.project{min-height:280px}.section-top{display:block}.section-top p{margin-top:12px}.skills{grid-template-columns:repeat(2,1fr)}.principles{grid-template-columns:1fr}.meta div{padding-right:10px}.meta div+div{padding-left:14px}.contact{align-items:start;flex-direction:column}}
+    @media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 30px))}.top{padding:16px 0}.nav{gap:14px}.nav a{font-size:.78rem}.nav a:nth-child(2){display:none}.hero h1{font-size:3.45rem}.intro{font-size:1rem}.section{padding:60px 0}.meta{grid-template-columns:1fr}.meta div,.meta div+div{padding:12px 0;border-left:0}.meta div+div{border-top:1px solid var(--line)}.project{padding:20px}.foot{align-items:start;gap:13px;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="#top" aria-label="Aryan home">aryan<span><b>.</b></span></a>
+      <nav class="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#approach">Approach</a><a href="#skills">Focus</a><a class="nav-cta" href="https://github.com/Aryan772002">GitHub ↗</a></nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <div class="eyebrow"><span class="dot" aria-hidden="true"></span> Python · AI/ML · Software engineering</div>
+          <h1 id="hero-title">I build useful software for <span>real problems.</span></h1>
+          <p class="intro">I’m Aryan. I work across Python and AI focused software, with an interest in making model behavior easier to inspect and products easier to trust.</p>
+          <div class="actions">
+            <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button" href="https://github.com/Aryan772002">GitHub profile <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="A sample claim check result">
+          <div class="card-head"><span>grounded_checker.py</span><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="code" aria-label="Example result: partially supported claim">
+            <div><span class="dim">{</span></div>
+            <div>&nbsp;&nbsp;<span class="key">"claim"</span>: <span class="value">"Return within 90 days"</span>,</div>
+            <div>&nbsp;&nbsp;<span class="key">"verdict"</span>: <span class="value">"partially_supported"</span>,</div>
+            <div>&nbsp;&nbsp;<span class="key">"coverage"</span>: <span class="value">0.67</span>,</div>
+            <div>&nbsp;&nbsp;<span class="key">"evidence"</span>: <span class="value">"Returns within 30 days"</span></div>
+            <div><span class="dim">}</span></div>
+            <div class="comment"># show the match. keep a human in the loop.</div>
+          </div>
+          <div class="hero-note">Small, explainable checks can make review more concrete.</div>
+        </aside>
+      </section>
+
+      <div class="meta" aria-label="Areas of focus">
+        <div><strong>01 / Build</strong><span>Python tools and product software</span></div>
+        <div><strong>02 / Explore</strong><span>Grounded AI and practical evaluation</span></div>
+        <div><strong>03 / Care</strong><span>Clear behavior and useful tests</span></div>
+      </div>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-top"><div><div class="kicker">Selected projects</div><h2 id="work-title">Built, shipped, inspectable.</h2></div><p>Three public projects, each with source code and a live demo to explore.</p></div>
+        <div class="projects">
+          <article class="project main">
+            <div class="project-main-top"><div><div class="project-id">PROJECT / 01</div><h3>AI Contract Analysis Assistant</h3><p>A React PDF workspace connected to FastAPI for text extraction, contract summaries, key-field extraction, and source-cited Q&amp;A.</p><div class="detail">Uses PyMuPDF and Groq. Retrieval can use a lightweight TF-IDF fallback or optional sentence embeddings with FAISS. Demo uploads are processed in memory.</div></div><div class="project-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h7l4 4V20H7z"/><path d="M14 3.5v4h4M10 12h5M10 15.5h5"/></svg></div></div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">PyMuPDF</span><span class="tag">TF-IDF / FAISS</span></div>
+            <div class="project-bottom"><a class="project-link" href="https://github.com/Aryan772002/AI-Contract-Analysis-Assistant">View source and README ↗</a><a class="project-link" href="https://ai-contract-analysis-assistant.vercel.app/">Open live demo ↗</a></div>
+          </article>
+          <article class="project secondary">
+            <div class="project-main-top"><div><div class="project-id">PROJECT / 02</div><h3>Grounded or Not</h3><p>A deterministic checker that compares answer claims with reference text and returns a verdict, closest evidence, lexical coverage, and a short explanation.</p><div class="detail">Includes a Python CLI, authored examples, and automated tests. The browser demo runs locally without sending text to a server.</div></div><div class="project-mark" aria-hidden="true">{ }</div></div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">AI evaluation</span><span class="tag">CLI</span><span class="tag">Testing</span><span class="tag">JavaScript</span></div>
+            <div class="project-bottom"><a class="project-link" href="https://github.com/Aryan772002/grounded-or-not">View source ↗</a><a class="project-link" href="https://aryan772002.github.io/grounded-or-not/">Try browser demo ↗</a></div>
+          </article>
+          <article class="project secondary">
+            <div class="project-main-top"><div><div class="project-id">PROJECT / 03</div><h3>MockMate</h3><p>An AI interview practice app with structured feedback, realtime speech transcription, resume scoring, and interview performance summaries.</p><div class="detail">The repository separates the web application in <code>client/</code> from API and interview logic in <code>server/</code>.</div></div><div class="project-mark" aria-hidden="true">M</div></div>
+            <div class="tags"><span class="tag">JavaScript</span><span class="tag">AI feedback</span><span class="tag">Speech</span><span class="tag">Full stack</span></div>
+            <div class="project-bottom"><a class="project-link" href="https://github.com/Aryan772002/mockmate">View source and README ↗</a><a class="project-link" href="https://mockmate-ruby.vercel.app/">Open live demo ↗</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="approach" aria-labelledby="approach-title">
+        <div class="section-top"><div><div class="kicker">How I work</div><h2 id="approach-title">Make the behavior clear.</h2></div><p>I like projects where the result can be understood, checked, and improved by the next person who reads the code.</p></div>
+        <div class="principles">
+          <article class="principle"><div class="num">01 — EXPLAIN</div><h3>Show the evidence</h3><p>Return the closest source and a plain language reason, so a verdict can be reviewed rather than blindly trusted.</p></article>
+          <article class="principle"><div class="num">02 — CHECK</div><h3>Test real cases</h3><p>Use clear examples for supported, unsupported, and partial matches, then keep the limits visible.</p></article>
+          <article class="principle"><div class="num">03 — ITERATE</div><h3>Stay honest about limits</h3><p>Start with a useful baseline, identify where it misses, and make the next improvement measurable.</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section-top"><div><div class="kicker">Technical focus</div><h2 id="skills-title">Tools I’ve used in my work.</h2></div><p>Focused on practical software foundations and applied AI.</p></div>
+        <div class="skills">
+          <div class="skill"><strong>Python</strong><span>CLI, text processing</span></div>
+          <div class="skill"><strong>AI / ML</strong><span>Grounding, retrieval, evaluation</span></div>
+          <div class="skill"><strong>JavaScript</strong><span>Interactive browser UI</span></div>
+          <div class="skill"><strong>Testing</strong><span>Examples, automated checks</span></div>
+          <div class="skill"><strong>HTML &amp; CSS</strong><span>Responsive interfaces</span></div>
+          <div class="skill"><strong>PDF processing</strong><span>Text extraction, chunks</span></div>
+          <div class="skill"><strong>GitHub</strong><span>Source and project docs</span></div>
+          <div class="skill"><strong>Product thinking</strong><span>Evidence and clarity</span></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="contact-title">
+        <div class="contact"><div><div class="kicker">Let’s connect</div><h2 id="contact-title">Have a problem worth solving?</h2><p>See the code and project notes on GitHub, or reach out through my profile.</p></div><a class="button primary" href="https://github.com/Aryan772002">Connect on GitHub ↗</a></div>
+      </section>
+    </main>
+
+    <footer class="foot"><span>© <span id="year"></span> Aryan · Built as a fast, dependency free portfolio.</span><div class="foot-links"><a href="https://github.com/Aryan772002">GitHub</a><a href="#top">Back to top ↑</a></div></footer>
+  </div>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
