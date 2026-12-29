@@ -8,7 +8,7 @@ Open `index.html` in a browser.
 
 ## Published site
 
-Live: <https://aryan772002.github.io/>
+Live: <https://aryan772002.github.io/index.html>
 
 Source: <https://github.com/Aryan772002/Aryan772002.github.io>
 
